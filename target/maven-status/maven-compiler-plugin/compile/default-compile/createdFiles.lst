@@ -1,0 +1,8 @@
+com\mycompany\parcialbackend0\resources\JakartaEE11Resource.class
+com\mycompany\parcialbackend0\logica\Conexion.class
+com\mycompany\parcialbackend0\JakartaRestConfiguration.class
+com\mycompany\parcialbackend0\servlets\EliminarReserva.class
+com\mycompany\parcialbackend0\servlets\CrearReserva.class
+com\mycompany\parcialbackend0\logica\GestorReservas.class
+com\mycompany\parcialbackend0\modelo\Reserva.class
+com\mycompany\parcialbackend0\servlets\ListaReservas.class
